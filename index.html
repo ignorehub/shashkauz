@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>SHASHKA — Rus shashkasi, o‘zbek tilida</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="shell">
+      <div class="logo">SHASHKA</div>
+    </div>
+  </header>
+  <main class="page">
+    <div class="shell">
+      <div class="status">
+        <div class="turn">Navbat: <span class="turn-color" id="turnColor">Oq</span></div>
+        <div class="scores">
+          <div class="score"><span class="piece-mark white"></span><span>Oq: <b id="whiteCount">12</b></span></div>
+          <div class="score"><span class="piece-mark black"></span><span>Qora: <b id="blackCount">12</b></span></div>
+        </div>
+      </div>
+      <div class="board-panel">
+        <div class="board-wrap" id="boardWrap">
+          <div id="board" class="board"></div>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="undoBtn" class="btn btn-outline" disabled>Bekor qilish</button>
+        <button id="newGameBtn" class="btn btn-fill">Yangi o'yin</button>
+      </div>
+      <div class="history-card">
+        <h3 class="history-title">O'yin tarixi</h3>
+        <ul id="historyList" class="history-list"></ul>
+      </div>
+    </div>
+  </main>
+  <div id="resultModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card">
+      <h2 id="resultTitle">G‘olib</h2>
+      <p id="resultMessage"></p>
+      <button id="playAgainBtn" class="btn btn-fill">Yana o'ynash</button>
+    </div>
+  </div>
+  <script src="js/rules.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
